@@ -1,0 +1,88 @@
+.sub-page { background: var(--bg); min-height: 100vh; }
+.sub-content { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+.sub-header { text-align: center; margin-bottom: 40px; }
+.sub-header h2 { font-size: 2rem; margin-bottom: 10px; }
+.sub-header p { font-size: 1rem; color: var(--text-secondary); }
+
+.plans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+.plan-card {
+  background: var(--white); border: 2px solid var(--border);
+  border-radius: var(--radius-xl); padding: 28px 24px;
+  cursor: pointer; transition: var(--transition); position: relative;
+  display: flex; flex-direction: column; gap: 16px;
+}
+.plan-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.plan-card.selected { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+.plan-card.popular { border-color: var(--primary); }
+
+.popular-tag {
+  position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+  background: var(--primary); color: white; font-size: 0.75rem; font-weight: 700;
+  padding: 4px 14px; border-radius: 100px; font-family: var(--font-display);
+  white-space: nowrap;
+}
+
+.plan-tag { display: inline-block; padding: 4px 12px; border-radius: 100px; font-size: 0.78rem; font-weight: 700; font-family: var(--font-display); }
+.plan-name { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; color: var(--text-primary); }
+
+.plan-price { display: flex; align-items: baseline; gap: 4px; }
+.price-currency { font-size: 0.85rem; font-weight: 700; color: var(--text-muted); }
+.price-value { font-family: var(--font-display); font-size: 2rem; font-weight: 800; color: var(--text-primary); }
+.price-period { font-size: 0.85rem; color: var(--text-muted); }
+
+.plan-features { display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.plan-feature { display: flex; align-items: center; gap: 8px; font-size: 0.875rem; color: var(--text-secondary); }
+
+.plan-select-btn {
+  padding: 10px 20px; border-radius: var(--radius-md);
+  border: 2px solid; font-weight: 700; font-size: 0.875rem;
+  text-align: center; transition: var(--transition); font-family: var(--font-display);
+}
+
+/* Payment */
+.payment-section { max-width: 560px; margin: 0 auto; }
+.payment-methods { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+
+.payment-method-card {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 18px; background: var(--white);
+  border: 2px solid var(--border); border-radius: var(--radius-lg);
+  cursor: pointer; transition: var(--transition);
+}
+.payment-method-card:hover { border-color: var(--primary); background: var(--primary-light); }
+.payment-method-card.selected { border-color: var(--primary); background: var(--primary-light); }
+
+.pay-icon {
+  width: 44px; height: 44px; background: var(--bg);
+  border-radius: var(--radius-md); display: flex;
+  align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+.payment-form { display: flex; flex-direction: column; margin-bottom: 24px; }
+
+.mobile-pay-notice {
+  padding: 14px 16px; background: var(--warning-light);
+  border-radius: var(--radius-md); font-size: 0.85rem;
+  color: #92400e; line-height: 1.6; border: 1px solid #fde68a;
+}
+
+.payment-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+
+/* Pending */
+.sub-pending {
+  max-width: 480px; margin: 80px auto; text-align: center;
+  background: var(--white); border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl); padding: 48px 40px;
+  animation: fadeUp 0.5s ease forwards;
+}
+.pending-icon { width: 80px; height: 80px; background: var(--primary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+.sub-pending h2 { font-size: 1.7rem; margin-bottom: 12px; }
+.sub-pending p { color: var(--text-secondary); margin-bottom: 24px; line-height: 1.6; }
+.pending-info { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; text-align: left; }
+.pending-row { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-primary); font-weight: 500; }
+.pending-note { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 24px; padding: 12px 16px; background: var(--bg); border-radius: var(--radius-md); }
+
+@media (max-width: 768px) {
+  .plans-grid { grid-template-columns: 1fr; }
+}

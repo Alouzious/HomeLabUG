@@ -1,0 +1,42 @@
+.verify-page {
+  min-height: 100vh; background: linear-gradient(135deg, #e8f1fb 0%, #f4f7fb 100%);
+  display: flex; align-items: center; justify-content: center; padding: 40px 20px;
+}
+.verify-card {
+  background: var(--white); border-radius: var(--radius-xl); box-shadow: var(--shadow-xl);
+  padding: 48px 40px; max-width: 520px; width: 100%; text-align: center;
+  animation: fadeUp 0.5s ease forwards;
+}
+.verify-icon {
+  width: 80px; height: 80px; background: var(--primary-light); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;
+}
+.verify-card h2 { font-size: 1.7rem; margin-bottom: 12px; }
+.verify-card > p { color: var(--text-secondary); line-height: 1.7; margin-bottom: 28px; }
+
+.verify-steps { display: flex; flex-direction: column; gap: 0; margin-bottom: 28px; text-align: left; }
+
+.verify-step {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 14px 0; border-left: 2px solid var(--border); padding-left: 20px;
+  position: relative; margin-left: 8px;
+}
+.verify-step:last-child { border-left: 2px solid transparent; }
+.verify-step::before {
+  content: ''; position: absolute; left: -8px; top: 18px;
+  width: 14px; height: 14px; border-radius: 50%; background: var(--border); border: 2px solid var(--white);
+}
+.verify-step.done::before { background: var(--success); }
+.verify-step.current::before { background: var(--warning); }
+.verify-step.pending::before { background: var(--border); }
+
+.verify-step strong { display: block; font-size: 0.9rem; font-weight: 700; color: var(--text-primary); }
+.verify-step span { font-size: 0.8rem; color: var(--text-muted); }
+
+.step-circle { width: 18px; height: 18px; }
+
+.verify-info {
+  background: var(--bg); border-radius: var(--radius-md); padding: 14px 16px;
+  margin-bottom: 24px; text-align: left;
+}
+.verify-info p { font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary); }

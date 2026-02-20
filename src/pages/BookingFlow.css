@@ -1,0 +1,110 @@
+.booking-page { background: var(--bg); min-height: 100vh; }
+
+.booking-steps-mini { display: flex; align-items: center; gap: 8px; }
+.booking-step-mini { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; color: var(--text-muted); }
+.booking-step-mini.active { color: var(--primary); }
+.booking-step-mini.done { color: var(--success); }
+.step-num {
+  width: 22px; height: 22px; border-radius: 50%; background: var(--bg);
+  border: 2px solid var(--border); display: flex; align-items: center;
+  justify-content: center; font-size: 0.75rem; font-weight: 700;
+}
+.booking-step-mini.active .step-num { background: var(--primary); border-color: var(--primary); color: white; }
+.booking-step-mini.done .step-num { background: var(--success-light); border-color: var(--success); color: var(--success); }
+
+.booking-content { max-width: 760px; margin: 0 auto; padding: 32px 24px; }
+
+.booking-provider-tag {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 14px 18px; margin-bottom: 32px;
+}
+.booking-provider-tag strong { display: block; font-weight: 700; font-size: 0.95rem; }
+.booking-provider-tag span { font-size: 0.8rem; color: var(--text-muted); display: flex; align-items: center; gap: 4px; margin-top: 2px; }
+
+.booking-step-title { font-size: 1.6rem; font-weight: 800; margin-bottom: 8px; }
+.booking-step-sub { color: var(--text-muted); margin-bottom: 28px; }
+
+/* Tests */
+.tests-select-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 28px; }
+.test-select-card {
+  background: var(--white); border: 2px solid var(--border);
+  border-radius: var(--radius-lg); padding: 16px; cursor: pointer;
+  transition: var(--transition); display: flex; flex-direction: column; gap: 10px;
+}
+.test-select-card:hover { border-color: var(--primary); background: var(--primary-light); }
+.test-select-card.selected { border-color: var(--primary); background: var(--primary-light); }
+.test-select-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.test-name { font-weight: 700; font-size: 0.9rem; color: var(--text-primary); }
+.test-category { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; }
+.test-select-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--text-muted); }
+.test-select-meta span { display: flex; align-items: center; gap: 4px; }
+.test-price { font-weight: 700; color: var(--primary); font-size: 0.85rem; }
+
+/* Dates */
+.date-grid { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.date-chip {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 10px 14px; background: var(--white); border: 2px solid var(--border);
+  border-radius: var(--radius-md); cursor: pointer; transition: var(--transition);
+  min-width: 60px; font-family: var(--font-body);
+}
+.date-chip:hover { border-color: var(--primary); background: var(--primary-light); }
+.date-chip.selected { border-color: var(--primary); background: var(--primary); color: white; }
+.date-chip.selected .date-day, .date-chip.selected .date-num, .date-chip.selected .date-month { color: white; }
+.date-day { font-size: 0.72rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; }
+.date-num { font-size: 1.2rem; font-weight: 800; font-family: var(--font-display); color: var(--text-primary); }
+.date-month { font-size: 0.72rem; color: var(--text-muted); }
+
+/* Times */
+.time-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.time-chip {
+  padding: 9px 18px; background: var(--white); border: 2px solid var(--border);
+  border-radius: var(--radius-md); cursor: pointer; transition: var(--transition);
+  font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); font-family: var(--font-body);
+}
+.time-chip:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
+.time-chip.selected { border-color: var(--primary); background: var(--primary); color: white; }
+
+.booking-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 32px; }
+
+/* Confirm */
+.confirm-card {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: var(--radius-xl); padding: 24px; margin-bottom: 20px;
+  display: flex; flex-direction: column; gap: 0;
+}
+.confirm-row {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 14px 0; border-bottom: 1px solid var(--border);
+}
+.confirm-row:first-child { padding-top: 0; }
+.confirm-icon { width: 36px; height: 36px; background: var(--primary-light); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.confirm-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 3px; }
+.confirm-value { font-size: 0.95rem; font-weight: 600; color: var(--text-primary); }
+.confirm-test { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.confirm-test-name { font-size: 1rem; font-weight: 700; color: var(--primary); margin-top: 4px; }
+.confirm-notes { padding-top: 14px; }
+
+.location-notice {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 16px; background: var(--primary-light);
+  border-radius: var(--radius-md); font-size: 0.85rem;
+  color: var(--primary); font-weight: 500; margin-bottom: 8px;
+}
+
+/* Success */
+.booking-success {
+  max-width: 480px; margin: 80px auto; text-align: center;
+  background: var(--white); border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl); padding: 48px 40px;
+  animation: fadeUp 0.5s ease forwards;
+}
+.success-icon { margin-bottom: 20px; }
+.booking-success h2 { font-size: 1.8rem; margin-bottom: 12px; }
+.booking-success p { color: var(--text-secondary); line-height: 1.6; margin-bottom: 20px; }
+.booking-summary-card {
+  background: var(--bg); border-radius: var(--radius-lg);
+  padding: 16px 20px; margin: 20px 0; display: flex; flex-direction: column; gap: 10px; text-align: left;
+}
+.summary-row { display: flex; align-items: center; gap: 10px; font-size: 0.9rem; font-weight: 500; color: var(--text-primary); }
